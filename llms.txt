@@ -1,0 +1,46 @@
+# Benedict Mwenda | QAQA Softwares
+
+> Benedict Mwenda is a web designer, full-stack developer and M-Pesa integrator based in Nairobi, Kenya. He runs QAQA Softwares, offering website design and development, M-Pesa payment integration, branding, graphic design, video production, creative writing and digital marketing.
+
+This is a one-page portfolio site. All public content is on the home page; section anchors are listed below. The /admin.html page is a private dashboard and is not for crawling.
+
+## Pages
+- [Home](https://benedictmwenda.netlify.app/#home): Introduction: designer, developer, M-Pesa integrator, freelancer.
+- [About](https://benedictmwenda.netlify.app/#about): Background, about 6 years of experience in web development and graphic design. CV download.
+- [Portfolio](https://benedictmwenda.netlify.app/#portfolio): Selected work: web development, web design, logo and branding, graphic design, video.
+- [Services](https://benedictmwenda.netlify.app/#service): Video production, brand identity, creative writing, digital marketing.
+- [Blog](https://benedictmwenda.netlify.app/#blog): Short articles on web and app design.
+- [Contact](https://benedictmwenda.netlify.app/#contact): Contact form and direct details.
+
+## Skills
+- Website design and development
+- Mobile applications
+- M-Pesa integration
+- Graphic design
+- Video editing
+
+## Services (starting prices in USD)
+- Video Production: from $10. Promotional videos, social media clips, edited footage.
+- Brand Identity: from $5. Logos, colours, typography, basic brand guidelines.
+- Creative Writing: from $69. Website copy, product descriptions, captions, short articles.
+- Digital Marketing: from $79. Social content, simple campaigns, online presence setup.
+Final pricing depends on scope; clients request a quote through the contact form.
+
+## Background
+- Product Designer, UI/UX Expert and Senior Developer at QAQA Softwares (2023 to present)
+- Developer at Aytron Studio (2023 to present)
+- Full-stack development training, Emobilis Technology Training Institute (2023 to 2024)
+- Graphic design and visual communication, Envato Studio (2021 to 2024)
+- Software Engineering, Nyeri Technical Polytechnic (2025 to present)
+
+## Contact
+- Email: beneditc64@gmail.com
+- Phone / WhatsApp: +254 794 536 597
+- WhatsApp: https://wa.me/message/AEDRFOEVA3WMN1
+- GitHub: https://github.com/benedictmwenda
+- Instagram: https://www.instagram.com/qaqaspecq
+- Availability: Monday to Friday, 8:00 a.m. to 8:00 p.m. GMT+3
+
+## Optional
+- [CV (PDF)](https://benedictmwenda.netlify.app/assets/img/about/Benedict-Mwenda-CV.pdf)
+- [Sitemap](https://benedictmwenda.netlify.app/sitemap.xml)
